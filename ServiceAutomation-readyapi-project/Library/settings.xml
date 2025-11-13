@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<con:testSuite id="2deb4315-44ec-42b0-a7eb-39e4b0c65fa4" name="Library" xmlns:con="http://eviware.com/soapui/config"><con:settings id="0e7f2438-a021-4fcf-b889-794cffc3a28a"><con:setting id="2deb4315-44ec-42b0-a7eb-39e4b0c65fa4fileName">Library</con:setting></con:settings><con:runType>SEQUENTIAL</con:runType><con:properties/><con:reportParameters/></con:testSuite>

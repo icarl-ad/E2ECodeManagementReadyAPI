@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<con:testCase id="fad6faf4-e40e-48bc-a0d9-804d20554ea9" discardOkResults="false" failOnError="false" failTestCaseOnErrors="true" keepSession="false" name="ReusableScripts" searchProperties="true" timeout="0" xmlns:con="http://eviware.com/soapui/config"><con:settings><con:setting id="fad6faf4-e40e-48bc-a0d9-804d20554ea9fileName">ReusableScripts</con:setting></con:settings><con:testStep type="groovy" name="ReusableLib" id="7c84a777-d593-4b7b-8cdf-71cf5d792210"><con:settings/><con:config><script>
+class Testing {
+
+	def log
+	def context
+	def testRunner
+	
+	def Testing(log, testRunner, context) {
+		this.log = log
+		this.testRunner = testRunner
+		this.context = context
+	}
+
+
+
+	def displayMessage() {
+		log.info "This is a reusable Method"
+	}
+
+	def calculateSum(def a, def b) {
+		def c = a + b
+		log.info c
+		}
+	}
+
+
+context.setProperty("obj", new Testing(log, testRunner, context))</script></con:config></con:testStep><con:properties/><con:reportParameters/></con:testCase>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<con:testCase id="513f0cdd-2f6a-43d2-a6e5-ef7964c25caf" discardOkResults="false" failOnError="false" failTestCaseOnErrors="true" keepSession="false" name="TC_001" searchProperties="true" timeout="0" xmlns:con="http://eviware.com/soapui/config"><con:settings><con:setting id="513f0cdd-2f6a-43d2-a6e5-ef7964c25caffileName">TC_001</con:setting></con:settings><con:testStep type="groovy" name="CallOfReusableLib" id="46c97b37-031b-4b6e-822b-701acba1b9f6"><con:settings/><con:config><script>def suiteRef = testRunner.testCase.testSuite.project.testSuites["Library"]
+def reusableStep = suiteRef.testCases["ReusableScripts"].testSteps["ReusableLib"]
+
+reusableStep.run(testRunner, context)
+
+def myObj = context.obj
+myObj.displayMessage()
+myObj.calculateSum(23, 45)</script></con:config></con:testStep><con:properties/><con:reportParameters/></con:testCase>
